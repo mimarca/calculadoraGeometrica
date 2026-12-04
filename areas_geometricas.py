@@ -1,6 +1,7 @@
 """
 ===============================================================================
 CALCULADORA GEOMÉTRICA: Ejercicio guiado
+Módulo: aŕeas_geometreicas
 ===============================================================================
 
     Archivo: areas_geometricas.py
@@ -19,8 +20,31 @@ CALCULADORA GEOMÉTRICA: Ejercicio guiado
     Esa mejora se añadirá posteriormente
 
     Revisiones:
+        0.0.0   03/12/2026   Crear archivo
 
-        0.0.0   03/12/2026  Versión inicial
+            086d02f:    Commit inicial en la rama (solo rama, sin archivo)
+
+        1.0.0   03/12/2026  Incorporar funciones de cálculo de áreas
+
+            495aabb:    Commit que incorpora esta versión a la rama
+            gh PR#1:    PR (Pull request): main ← feature/areas-geometricas
+            f2fd800:    Commit de merge tras aceptar PR en GitHub
+
+        (   Ahora mismo estoy poniendo los HASHES aquí porque no se me pase
+            y a modo de aprendidaje, pero esto no se pone aquí.
+            Git ya mantiene el historial de commits, por eso es importante 
+            poner las desciptciones suficientemente claras. 
+            GitHub hace lo propio con las pull request
+            Los HASHES son los identificadores (únicos) de los commit         )
+
+        (   Aquí solo se ponen los cambios fundamentales sobre el módulo      )
+
+        (   Tampoco tiene sentido hacerlo en el archivo, dado que al 
+            actualizarlo en GIT, se creará un commit nuevo que nunca aparecerá
+            como el último commit. 
+            Si quieres ésto, habría que hacerlo en un archivo nuevo en el que
+            no sea importante conocer su último commit, por ejemplo Hashes.md )    
+            
 ===============================================================================
 """
 
